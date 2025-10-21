@@ -1,0 +1,5 @@
+{
+  "name": "Indonesian Language Adventure Quiz",
+  "description": "An interactive text adventure game for educators to create quizzes about Indonesian language words. Powered by Gemini, it dynamically generates stories and questions based on a chosen topic.",
+  "requestFramePermissions": []
+}
